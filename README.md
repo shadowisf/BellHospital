@@ -8,8 +8,6 @@ Made by Les Paul Ranalan for the Software Engineering module **SWE4201** (comple
 
 <img width="1259" alt="Bell Hospital main menu" src="https://github.com/shadowisf/BellHospital/assets/97739695/7a11519b-3ed1-4338-8295-d92995697c30">
 
----
-
 ## Records
 
 | Record           | Each entry holds                                                                                                                     | Search by                                                    |
@@ -24,8 +22,6 @@ Each record has the same operations: **add**, **refresh** (list everything again
 Appointments also have **access**: enter a patient's registration ID and a doctor's staff ID to see the appointment together with the full patient and doctor details.
 
 While entering a number, type `000` to cancel. Typing text where a number is expected restarts the current record after a few seconds. **About program** (option 5) describes every record and operation.
-
----
 
 ## Tech stack
 
@@ -52,8 +48,6 @@ BellHospital/
 ### How data is stored
 
 Each record is an `ArrayList` of objects, written with `ObjectOutputStream` to its own `.txt` file after every change and read back when the record opens. The files are binary, not readable text, and are found relative to the folder the program runs from, so run it from the repository root. The repository's files come with sample patients, doctors, appointments and medicines.
-
----
 
 ## Running it locally
 
